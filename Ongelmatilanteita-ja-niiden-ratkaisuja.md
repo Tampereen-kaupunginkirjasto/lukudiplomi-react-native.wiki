@@ -9,3 +9,14 @@ sudo apt-get install lib32stdc++6 lib32z1
 ```
 
 Lähde: https://stackoverflow.com/questions/33427893/can-not-run-android-sdk-build-tools-23-0-2-aapt
+
+## Käynnistysikkuna (engl. launch or splash screen)
+
+Tämän kanssa on ollut ongelmia. Käyetty `react-native-splash-screen` paketti on päivittämättä (siis paketin tekijä ei ole päivittänyt kuukausiin pakettia) ja ongelmia (engl. issues) ja yhdistämispyyntöjä (engl. pull requests) on avoinna ja ratkaisematta.
+
+Miten ratkaista? 
+
+- Ohjelmoida itse (ohjeet tähän on olemassa netissä)
+- Expo SDK (pelkistetty työnkulku; engl. bare workflow)
+
+TODO: Kirjaa tänne, kun on selvillä, mitä valitaan
