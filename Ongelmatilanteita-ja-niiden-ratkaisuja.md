@@ -19,4 +19,6 @@ Miten ratkaista?
 - Ohjelmoida itse (ohjeet tähän on olemassa netissä)
 - Expo SDK (pelkistetty työnkulku; engl. bare workflow)
 
-TODO: Kirjaa tänne, kun on selvillä, mitä valitaan
+Näillä näkymin valitaan Expo (pelkistetty työnkulku). Näyttäisi siltä, että Expon kirjastoja voi käyttää yksittäin pelkässä React Native -projektissa. Tämä vaikuttaisi tällä hetkellä hyvältä ratkaisulta.
+
+Päivitetään tätä informaatiota, jos jotakin muuta ilmenee.
